@@ -30,6 +30,9 @@
 
   // A static page can't read another site's response, so this is a reachability
   // check: any response at all means the host is up; an error or timeout means it isn't.
+  // Apps behind Cloudflare Access answer with a redirect to the team sign-in domain
+  // (spockvoyager.cloudflareaccess.com). That domain must stay in connect-src in
+  // index.html's Content-Security-Policy, or the redirect is blocked and the app shows "Offline".
   const cards = [...document.querySelectorAll('.card[data-ping]')];
   const summary = document.getElementById('summary');
   const summaryText = document.getElementById('summary-text');

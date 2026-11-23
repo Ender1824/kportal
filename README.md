@@ -35,7 +35,8 @@ The launch page for the apps hosted on Kportal, served at https://www.kportal.ne
 - **Minecraft:** player counts and the game version come from the public `api.mcsrvstat.us` service. **Copy address** copies `mc.kportal.net`.
 - **Shortcuts:** `1`–`4` open the apps and `5` copies the server address.
 - **Plex:** links to `https://app.plex.tv/`, where friends sign in with their own Plex account and see the libraries shared with them. It shows "app.plex.tv" instead of a status, because your Plex server is not at a kportal.net address the page can check.
-- **Security:** the Content-Security-Policy in `index.html` only lets the page load its own files and contact `*.kportal.net` and the Minecraft status service. It allows no inline scripts or styles.
+- **Security:** the Content-Security-Policy in `index.html` only lets the page load its own files and contact `*.kportal.net`, the Cloudflare Access sign-in domain (`spockvoyager.cloudflareaccess.com`) and the Minecraft status service. It allows no inline scripts or styles.
+- **Apps behind Cloudflare Access:** they answer the status check with a redirect to the Access sign-in page. The page follows it, which is why the Access domain is in the policy. Remove it and those apps show **Offline**. For these apps, **Online** means Cloudflare answered; Access hides whether the app behind it is up.
 - **Motion:** with "Reduce motion" turned on in the device settings, the page is completely still.
 
 ## Testing locally
