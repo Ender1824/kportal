@@ -205,6 +205,7 @@ main {
 
 .card-plex    { --accent: 229, 160, 13; }
 .card-request { --accent: 139, 116, 255; }
+.card-moviematch { --accent: 240, 196, 98; }
 .card-audio   { --accent: 214, 162, 82; }
 .card-books   { --accent: 74, 198, 148; }
 .card-mc      { --accent: 110, 190, 80; }
