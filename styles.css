@@ -209,6 +209,7 @@ main {
 .card-audio   { --accent: 214, 162, 82; }
 .card-books   { --accent: 74, 198, 148; }
 .card-mc      { --accent: 110, 190, 80; }
+.card-ship    { --accent: 226, 178, 94; }
 
 /* Accent edge light. */
 .card::before, .server::before {
